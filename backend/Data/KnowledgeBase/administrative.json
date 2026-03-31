@@ -1,0 +1,78 @@
+{
+  "domain": "administrative",
+  "description": "Administrative Agent knowledge base for SICT first-year students at CBU",
+  "entries": [
+    {
+      "id": "admin-001",
+      "intent": "registration_procedure",
+      "keywords": ["register", "registration", "enroll", "enrollment", "admission", "new student", "how to register"],
+      "question": "How do I register as a new student?",
+      "answer": "To register as a new first-year student at CBU: 1) Accept your offer of admission through the CBU admissions portal. 2) Pay the required registration fee and provide proof of payment. 3) Submit certified copies of your Grade 12 certificate and NRC/Passport. 4) Complete the registration form at the Academic Office or online portal. 5) Collect your student ID card from the Registry. 6) Proceed to your School (SICT) for academic orientation and course registration. Registration deadlines are strictly enforced — please check the CBU Academic Calendar for specific dates.",
+      "category": "registration"
+    },
+    {
+      "id": "admin-002",
+      "intent": "registration_procedure",
+      "keywords": ["documents", "required documents", "what to bring", "registration requirements", "paperwork"],
+      "question": "What documents do I need for registration?",
+      "answer": "For first-year registration at CBU, you will need: 1) Original and certified copy of your Grade 12/School Certificate. 2) Original and certified copy of your National Registration Card (NRC) or Passport. 3) Admission letter from CBU. 4) Proof of tuition fee payment or sponsorship letter. 5) Passport-size photographs (typically 4). 6) Medical fitness certificate (if required by your programme). 7) Any additional documents specified in your admission letter. All documents should be presented at the Academic Registry during the registration period.",
+      "category": "registration"
+    },
+    {
+      "id": "admin-003",
+      "intent": "registration_procedure",
+      "keywords": ["late registration", "missed registration", "registration deadline", "register late"],
+      "question": "What if I miss the registration deadline?",
+      "answer": "Late registration at CBU is subject to approval and may incur a late registration fee. If you miss the standard registration period: 1) Contact the Academic Registry immediately to explain your situation. 2) Apply for late registration through the prescribed form. 3) Pay any applicable late registration penalty fees. 4) Late registration is typically allowed within 2 weeks after the official registration deadline, but this varies. Students who fail to register within the extended period may have to defer to the next intake. Please contact the Registry at the earliest opportunity if you anticipate any delays.",
+      "category": "registration"
+    },
+    {
+      "id": "admin-004",
+      "intent": "tuition_fees",
+      "keywords": ["fees", "tuition", "fee structure", "how much", "cost", "tuition fees", "pay fees", "payment"],
+      "question": "How much are the tuition fees and how do I pay?",
+      "answer": "Tuition fees at CBU vary by programme. For SICT programmes, the fee structure is published by the Bursary each academic year. Payment methods include: 1) Bank deposit to the official CBU bank account (details available from the Bursary). 2) Mobile money payments (where applicable). 3) Direct payment at the CBU Bursary office. Students are required to pay at least 50% of tuition fees at registration, with the balance due by mid-semester. Always obtain and keep your payment receipts. For the current fee structure, contact the Bursary office or check the CBU website.",
+      "category": "fees"
+    },
+    {
+      "id": "admin-005",
+      "intent": "tuition_fees",
+      "keywords": ["scholarship", "bursary", "financial aid", "sponsor", "sponsorship", "GRZ", "government sponsorship"],
+      "question": "Are there scholarships or financial aid options?",
+      "answer": "CBU offers several financial support options: 1) Government-sponsored students (GRZ bursaries) have their fees paid through the Ministry of Education. Sponsored students should ensure their sponsorship letters are submitted to the Bursary on time. 2) CBU merit-based scholarships may be available for top-performing students. 3) External scholarships and bursaries from organizations such as the Higher Education Loans and Scholarships Board (HELSB). 4) Students facing financial difficulties should contact the Dean of Students office for guidance on available support. Apply early as funding is limited.",
+      "category": "fees"
+    },
+    {
+      "id": "admin-006",
+      "intent": "tuition_fees",
+      "keywords": ["fee deadline", "payment deadline", "when to pay", "fee due date", "fee balance"],
+      "question": "When are tuition fee payment deadlines?",
+      "answer": "Tuition fee deadlines at CBU are as follows: 1) At least 50% of total tuition fees must be paid at the time of registration. 2) The remaining balance is typically due by the mid-point of the semester. 3) Students who fail to clear their fee balance may be barred from sitting for examinations. 4) Specific deadline dates are published in the CBU Academic Calendar and communicated via notice boards. 5) Sponsored students must ensure sponsorship documentation is submitted before the registration deadline. Contact the Bursary for payment plan options if you are experiencing financial difficulties.",
+      "category": "fees"
+    },
+    {
+      "id": "admin-007",
+      "intent": "accommodation",
+      "keywords": ["accommodation", "hostel", "housing", "room", "dormitory", "on-campus", "residence", "where to stay"],
+      "question": "How do I apply for on-campus accommodation?",
+      "answer": "To apply for on-campus accommodation at CBU: 1) Complete the accommodation application form available from the Dean of Students office or the CBU website. 2) Submit the form along with proof of registration and fee payment. 3) Accommodation is allocated on a first-come, first-served basis, with priority given to first-year students and those from distant provinces. 4) Pay the accommodation fee as specified by the university. 5) Collect your room allocation from the Accommodation Office. On-campus housing is limited, so apply as early as possible. Students not allocated campus housing will need to arrange private accommodation off-campus.",
+      "category": "accommodation"
+    },
+    {
+      "id": "admin-008",
+      "intent": "accommodation",
+      "keywords": ["off-campus", "private accommodation", "renting", "private housing", "off campus stay"],
+      "question": "What about off-campus accommodation options?",
+      "answer": "For students who cannot secure on-campus accommodation at CBU: 1) The Dean of Students office maintains a list of approved off-campus accommodation providers near the university. 2) Common areas for student housing include neighborhoods within walking distance or short commute of the campus. 3) When choosing off-campus housing, consider proximity to campus, security, and cost. 4) The university recommends visiting properties in person before committing. 5) Off-campus students are still subject to university conduct rules. Contact the Dean of Students office for the latest list of recommended landlords and accommodation options.",
+      "category": "accommodation"
+    },
+    {
+      "id": "admin-009",
+      "intent": "accommodation",
+      "keywords": ["accommodation rules", "hostel rules", "curfew", "residence rules", "accommodation policy"],
+      "question": "What are the accommodation rules and policies?",
+      "answer": "CBU on-campus accommodation policies include: 1) Students must adhere to the residence curfew hours as set by the university. 2) Visitors must sign in and out at the reception and are not allowed to stay overnight. 3) Students are responsible for the condition of their rooms and any university property therein. 4) Damage to accommodation facilities will result in the student being liable for repair costs. 5) Noise and disturbances that disrupt other residents are strictly prohibited. 6) Alcohol and illegal substances are not permitted in university residences. Violation of these rules may result in loss of accommodation privileges. Full policies are outlined in the CBU Student Handbook.",
+      "category": "accommodation"
+    }
+  ]
+}

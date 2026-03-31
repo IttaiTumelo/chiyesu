@@ -1,0 +1,35 @@
+# .NET
+backend/bin/
+backend/obj/
+*.user
+*.suo
+*.cache
+*.vs/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Root node_modules (pnpm workspace)
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+backend/appsettings.Development.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

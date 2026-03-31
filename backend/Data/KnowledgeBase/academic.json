@@ -1,0 +1,70 @@
+{
+  "domain": "academic",
+  "description": "Academic Advisor Agent knowledge base for SICT first-year students at CBU",
+  "entries": [
+    {
+      "id": "acad-001",
+      "intent": "course_selection",
+      "keywords": ["courses", "course selection", "subjects", "modules", "electives", "units", "what courses", "course list"],
+      "question": "What courses do first-year SICT students take?",
+      "answer": "First-year students in the School of Information and Communication Technology (SICT) at CBU typically take foundational courses including: Introduction to Computer Science, Programming Fundamentals (Python/C++), Mathematics for Computing, Introduction to Information Technology, Communication Skills, and Computer Hardware Fundamentals. Elective options may vary by semester. Please consult the SICT departmental notice board or your academic advisor for the most current course list for your specific programme.",
+      "category": "courses"
+    },
+    {
+      "id": "acad-002",
+      "intent": "course_selection",
+      "keywords": ["register courses", "add course", "drop course", "change course", "course registration"],
+      "question": "How do I register for my courses?",
+      "answer": "Course registration is done through the student portal during the designated registration period at the start of each semester. Steps: 1) Log in to the CBU student portal. 2) Navigate to 'Course Registration'. 3) Select your programme and year of study. 4) Choose your courses from the available list. 5) Submit your selection for approval by your academic advisor. If you experience issues, visit the SICT departmental office for assistance.",
+      "category": "courses"
+    },
+    {
+      "id": "acad-003",
+      "intent": "course_selection",
+      "keywords": ["credit", "credits", "credit hours", "course load", "how many courses", "maximum courses"],
+      "question": "How many credits should I take per semester?",
+      "answer": "A typical full-time first-year student in SICT is expected to register for between 15 to 18 credit hours per semester. The minimum course load for a full-time student is 12 credit hours. Exceeding the maximum credit limit requires special approval from the Dean of SICT. Consult your academic advisor if you are unsure about your ideal course load.",
+      "category": "courses"
+    },
+    {
+      "id": "acad-004",
+      "intent": "exam_guidelines",
+      "keywords": ["exams", "examination", "exam rules", "exam schedule", "exam timetable", "test", "assessment"],
+      "question": "What are the examination guidelines?",
+      "answer": "CBU examination guidelines require students to: 1) Carry a valid student ID to every examination. 2) Arrive at least 30 minutes before the exam start time. 3) No electronic devices (phones, smartwatches) are allowed in the exam room. 4) Students arriving more than 30 minutes late will not be admitted. 5) Any form of academic dishonesty will result in disciplinary action as per the CBU Student Handbook. Exam timetables are published on the university notice boards and the student portal at least 2 weeks before the examination period.",
+      "category": "examinations"
+    },
+    {
+      "id": "acad-005",
+      "intent": "exam_guidelines",
+      "keywords": ["supplementary", "re-sit", "resit", "failed exam", "fail", "retake"],
+      "question": "What happens if I fail an exam?",
+      "answer": "If you fail a course, you may be eligible for a supplementary examination. The university allows supplementary exams for students who score between 40-49% in a course. Students scoring below 40% are typically required to repeat the course in the next academic year. Supplementary exam dates are published separately. You must register for supplementary exams through the Examinations Office. Please consult the CBU Academic Regulations for detailed progression rules.",
+      "category": "examinations"
+    },
+    {
+      "id": "acad-006",
+      "intent": "academic_progression",
+      "keywords": ["progression", "pass", "GPA", "grade point", "academic standing", "probation", "repeat year"],
+      "question": "What are the academic progression requirements?",
+      "answer": "To progress to the next year of study at CBU, students must: 1) Pass at least 50% of the registered credit hours for the academic year. 2) Maintain a minimum cumulative GPA as specified by the SICT programme requirements. 3) Students who fail to meet the minimum progression requirements may be placed on academic probation or required to repeat the year. 4) Students on academic probation must achieve the required GPA in the following semester to maintain their enrollment. Detailed progression rules are outlined in the CBU Academic Regulations handbook.",
+      "category": "progression"
+    },
+    {
+      "id": "acad-007",
+      "intent": "academic_progression",
+      "keywords": ["academic calendar", "semester dates", "when does semester start", "semester end", "term dates"],
+      "question": "When does the academic semester start and end?",
+      "answer": "The CBU academic year typically consists of two semesters. Semester 1 usually runs from January to May, and Semester 2 from June to October. Exact dates vary each year and are published in the official CBU Academic Calendar, which is available on the university website and notice boards. Orientation for first-year students usually takes place in the first week of Semester 1.",
+      "category": "progression"
+    },
+    {
+      "id": "acad-008",
+      "intent": "academic_progression",
+      "keywords": ["academic advisor", "advisor", "mentorship", "guidance", "academic help", "struggling"],
+      "question": "How can I get academic help or mentorship?",
+      "answer": "CBU provides several academic support channels: 1) Each student is assigned an Academic Advisor in their department whom they can consult for course guidance. 2) The SICT department holds regular office hours for student consultations. 3) Peer tutoring programmes may be available through the Student Affairs office. 4) The university library offers research and study skills workshops. Visit the SICT departmental office or the Dean of Students office for more information on available support services.",
+      "category": "progression"
+    }
+  ]
+}

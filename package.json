@@ -1,0 +1,13 @@
+{
+  "name": "cbu-chatbot",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c green,cyan \"dotnet run --project backend\" \"pnpm --filter frontend dev\"",
+    "dev:backend": "dotnet run --project backend",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "build:frontend": "pnpm --filter frontend build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
